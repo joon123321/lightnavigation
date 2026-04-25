@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #000;
+    font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+}
+
+#webcam {
+    display: none; /* 실제 비디오 숨김 (캔버스로만 출력) */
+}
+
+#outputCanvas {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+}
+
+#ui-container {
+    position: absolute;
+    bottom: 40px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    z-index: 10;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    background-color: #007AFF;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:active {
+    background-color: #0056b3;
+}
+
+#calibrateButton {
+    background-color: #34C759; /* 저장 버튼은 초록색으로 구분 */
+}
+
+#loadingMsg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    z-index: 20;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
